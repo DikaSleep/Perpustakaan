@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|c:\\andika latihan\\itssb\\perpustakaanapi\\perpustakaanapi\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|solutionrelative:perpustakaanapi\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|c:\\andika latihan\\itssb\\perpustakaanapi\\perpustakaanapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|solutionrelative:perpustakaanapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|c:\\andika latihan\\itssb\\perpustakaanapi\\perpustakaanapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|solutionrelative:perpustakaanapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|c:\\andika latihan\\itssb\\perpustakaanapi\\perpustakaanapi\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|solutionrelative:perpustakaanapi\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|c:\\andika latihan\\itssb\\perpustakaanapi\\perpustakaanapi\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|solutionrelative:perpustakaanapi\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|c:\\andika latihan\\itssb\\perpustakaanapi\\perpustakaanapi\\model\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|solutionrelative:perpustakaanapi\\model\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|c:\\andika latihan\\itssb\\perpustakaanapi\\perpustakaanapi\\data\\perpuscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|solutionrelative:perpustakaanapi\\data\\perpuscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|c:\\andika latihan\\itssb\\perpustakaanapi\\perpustakaanapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4A528B81-5DBC-BE2F-2045-6D7099382D1A}|PerpustakaanAPI\\PerpustakaanAPI.csproj|solutionrelative:perpustakaanapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Model\\Category.cs",
+              "RelativeDocumentMoniker": "PerpustakaanAPI\\Model\\Category.cs",
+              "ToolTip": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Model\\Category.cs",
+              "RelativeToolTip": "PerpustakaanAPI\\Model\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T02:34:06.7Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Model\\Book.cs",
+              "RelativeDocumentMoniker": "PerpustakaanAPI\\Model\\Book.cs",
+              "ToolTip": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Model\\Book.cs",
+              "RelativeToolTip": "PerpustakaanAPI\\Model\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T02:26:17.338Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "PerpustakaanAPI\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Controllers\\BookController.cs",
+              "RelativeToolTip": "PerpustakaanAPI\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAowH0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T02:22:26.804Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Model\\User.cs",
+              "RelativeDocumentMoniker": "PerpustakaanAPI\\Model\\User.cs",
+              "ToolTip": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Model\\User.cs",
+              "RelativeToolTip": "PerpustakaanAPI\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T02:07:35.371Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "PerpustakaanAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "PerpustakaanAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwGcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T02:03:05.171Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Program.cs",
+              "RelativeDocumentMoniker": "PerpustakaanAPI\\Program.cs",
+              "ToolTip": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Program.cs",
+              "RelativeToolTip": "PerpustakaanAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T02:01:30.92Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "perpusContext.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Data\\perpusContext.cs",
+              "RelativeDocumentMoniker": "PerpustakaanAPI\\Data\\perpusContext.cs",
+              "ToolTip": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\Data\\perpusContext.cs",
+              "RelativeToolTip": "PerpustakaanAPI\\Data\\perpusContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T02:01:17.917Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "PerpustakaanAPI\\appsettings.json",
+              "ToolTip": "C:\\Andika Latihan\\ITSSB\\PerpustakaanAPI\\PerpustakaanAPI\\appsettings.json",
+              "RelativeToolTip": "PerpustakaanAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T02:01:01.841Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
